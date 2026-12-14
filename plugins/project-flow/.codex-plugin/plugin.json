@@ -1,0 +1,18 @@
+{
+  "name": "project-flow",
+  "version": "1.0.2",
+  "description": "按阶段使用本机的开发技能，从项目想法或当前进度推进到可验证的交付。",
+  "skills": "./skills/",
+  "interface": {
+    "displayName": "Project Flow · 项目开发流程",
+    "shortDescription": "按项目进度选择技能，完成开发、审查、返修与验收",
+    "longDescription": "说明你想做的项目，或让 Codex 从已有代码继续。插件根据需求和验证结果选择本机的开发技能，遇到关键产品选择时给出建议，验收失败时回到对应步骤。",
+    "category": "Developer Tools",
+    "capabilities": ["Read", "Write"],
+    "defaultPrompt": [
+      "帮我从零开发一个项目，先梳理目标，再完成第一个可用版本并验收。",
+      "继续当前项目，检查已有进度，完成剩余功能并验证。",
+      "按项目流程检查当前版本，修复验收失败的功能并复测。"
+    ]
+  }
+}

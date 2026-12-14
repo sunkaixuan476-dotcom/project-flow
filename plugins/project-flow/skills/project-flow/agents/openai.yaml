@@ -1,0 +1,4 @@
+interface:
+  display_name: "项目开发流程"
+  short_description: "根据项目进度调用需求、架构、开发、审查和验收技能，失败时定位并返修"
+  default_prompt: "用 $project-flow:project-flow 帮我从当前进度开始完成这个项目，并逐项验证核心功能。"

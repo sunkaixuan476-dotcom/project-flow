@@ -1,0 +1,20 @@
+{
+  "name": "project-flow",
+  "interface": {
+    "displayName": "个人开发工具"
+  },
+  "plugins": [
+    {
+      "name": "project-flow",
+      "source": {
+        "source": "local",
+        "path": "./plugins/project-flow"
+      },
+      "policy": {
+        "installation": "AVAILABLE",
+        "authentication": "ON_INSTALL"
+      },
+      "category": "Developer Tools"
+    }
+  ]
+}
